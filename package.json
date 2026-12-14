@@ -27,7 +27,7 @@
   },
   "prettier": "@decidim/prettier-config",
   "devDependencies": {
-    "@decidim/dev": "^0.31.0",
+    "@decidim/dev": "^0.32.3",
     "@decidim/eslint-config": "^0.31.0",
     "@decidim/stylelint-config": "^0.31.0",
     "@tarekraafat/autocomplete.js": "^10.2.9",
